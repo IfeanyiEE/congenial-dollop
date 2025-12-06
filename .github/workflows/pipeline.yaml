@@ -20,4 +20,4 @@ jobs:
         run: npm install
 
       - name: Run tests
-        run: docker run my-app npm test
+        run: npm test
